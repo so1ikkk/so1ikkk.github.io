@@ -1,8 +1,7 @@
-.venv/
 venv/
+.idea/
 __pycache__/
 *.pyc
+.site/
 .DS_Store
-.idea/
 .vscode/
-site/
